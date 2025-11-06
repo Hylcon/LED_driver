@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: LED_PCB.PcbDoc   13.02.2023  20:31:23
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : LED_PCB.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      28mil (0.711mm)                                           Round             9         PTH        1.47inch (37.23mm)
+T2      30mil (0.757mm)                                           Round             16        PTH        2.15inch (54.68mm)
+T3      43mil (1.1mm)                                             Round             8         PTH        1.93inch (49.00mm)
+T4      51mil (1.3mm)                                             Round             2         PTH        0.26inch (6.60mm)
+T5      55mil (1.4mm)                                             Round             6         PTH        1.23inch (31.25mm)
+T6      124mil (3.16mm)                                           Round             2         PTH        0.23inch (5.75mm)
+T7      143mil (3.64mm)                                           Round             1         PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              44
+
+Total Processing Time (hh:mm:ss) : 00:00:00

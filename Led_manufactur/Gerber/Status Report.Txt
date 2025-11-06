@@ -1,0 +1,25 @@
+Project Outputs Generation Report
+---------------------------------
+Start Output Generation At 20:30:41 On 13.02.2023
+
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of PCB Document [LED_PCB.PcbDoc]
+   Generated File[LED_PCB.GTO]
+   Generated File[LED_PCB.GTP]
+   Generated File[LED_PCB.GTS]
+   Generated File[LED_PCB.GTL]
+   Generated File[LED_PCB.GBL]
+   Generated File[LED_PCB.GBS]
+   Generated File[LED_PCB.GBP]
+   Generated File[LED_PCB.GBO]
+   Generated File[LED_PCB.GM2]
+   Generated File[LED_PCB.RUL]
+   Generated File[LED_PCB.EXTREP]
+   Generated File[LED_PCB.REP]
+
+
+Files Generated   : 12
+Documents Printed : 0
+
+Finished Output Generation At 20:30:41 On 13.02.2023

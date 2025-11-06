@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "KiCad_LED_project-altium-import")(type "KiCad")(uri "${KIPRJMOD}/KiCad_LED_project-altium-import.kicad_sym")(options "")(descr ""))
+)
